@@ -1,0 +1,12 @@
+<h2>Последние 3 опубликованных поста</h2>
+<ul>
+{% for post in posts %}
+    <li>
+        <h3>{{ post.title }}</h3>
+        <p>{{ post.content }}</p>
+        <small>Опубликовано: {{ post.created_at }}</small>
+    </li>
+{% empty %}
+    <li>Нет опубликованных постов.</li>
+{% endfor %}
+</ul>
